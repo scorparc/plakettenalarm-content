@@ -106,7 +106,8 @@
       "vehicleTypes" : [
         "eScooter",
         "mofa",
-        "sPedelec"
+        "sPedelec",
+        "mobilityScooter"
       ]
     },
     {
@@ -148,7 +149,8 @@
       "vehicleTypes" : [
         "eScooter",
         "mofa",
-        "sPedelec"
+        "sPedelec",
+        "mobilityScooter"
       ]
     },
     {
@@ -274,7 +276,8 @@
       "vehicleTypes" : [
         "eScooter",
         "mofa",
-        "sPedelec"
+        "sPedelec",
+        "mobilityScooter"
       ]
     },
     {
@@ -362,5 +365,5 @@
   ],
   "schemaVersion" : 2,
   "season" : "2026/27",
-  "updatedAt" : "2026-11-04"
+  "updatedAt" : "2026-12-25"
 }
